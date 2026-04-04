@@ -65,7 +65,6 @@ Contrastive Latent Action Learning
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
 **Tools & Platforms:**
 
@@ -88,14 +87,6 @@ Contrastive Latent Action Learning
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Jianyi2004&theme=radical&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=c9d1d9)](https://github.com/Jianyi2004)
 
 </div>
-
----
-
-### 🏆 Achievements
-
-- 🥇 **National Scholarship** (国家奖学金) - Dec 2025
-- 🏆 **MCM/ICM Outstanding Winner Nominee** - Top 1.4% globally, Team Leader - May 2025
-- 🥇 **National College Student Operating System Competition** - First Prize - Aug 2025
 
 ---
 
