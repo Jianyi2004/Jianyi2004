@@ -82,14 +82,15 @@ Contrastive Latent Action Learning
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jianyi2004&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jianyi2004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165">
-</p>
+<div align="center">
+  
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jianyi2004&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&count_private=true)](https://github.com/Jianyi2004)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jianyi2004&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-</p>
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jianyi2004&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=6)](https://github.com/Jianyi2004)
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Jianyi2004&theme=radical&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=c9d1d9)](https://github.com/Jianyi2004)
+
+</div>
 
 ---
 
