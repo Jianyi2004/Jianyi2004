@@ -1,115 +1,68 @@
-<h1 align="center">Hi 👋, I'm Jianyi Zhou (周健毅)</h1>
-<h3 align="center">Undergraduate Student | Embodied AI & World Models Researcher</h3>
+<h1 align="center">Jianyi Zhou (周健毅)</h1>
 
 <p align="center">
-  <a href="https://jianyi2004.github.io"><img src="https://img.shields.io/badge/Website-jianyi2004.github.io-blue?style=flat-square&logo=google-chrome"></a>
-  <a href="mailto:hitzhoujy@163.com"><img src="https://img.shields.io/badge/Email-hitzhoujy@163.com-red?style=flat-square&logo=gmail"></a>
-  <a href="https://github.com/Jianyi2004"><img src="https://img.shields.io/github/followers/Jianyi2004?label=Follow&style=flat-square&logo=github"></a>
+  Ph.D. student at <b>Harbin Institute of Technology, Shenzhen</b> · Tactile Dexterous Manipulation · Embodied AI
+</p>
+
+<p align="center">
+  <a href="https://jianyi2004.github.io"><img src="https://img.shields.io/badge/Homepage-jianyi2004.github.io-1a4d8f?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"></a>
+  <a href="https://scholar.google.com/citations?user=_1fbIXsAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="mailto:hitzhoujy@163.com"><img src="https://img.shields.io/badge/Email-hitzhoujy%40163.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+I am a Ph.D. student at Harbin Institute of Technology, Shenzhen, advised by Prof. [Shuo Yang](https://homepage.hit.edu.cn/yangshuohit?lang=zh).
 
-- 🎓 B.Eng. in Computer Science @ **Harbin Institute of Technology, Shenzhen** (2022-2026)
-- 🔬 Research interests: **Embodied AI**, **World Models**, **Vision-Language-Action Models**
-- 🏆 **National Scholarship** recipient (2025)
-- 🥇 First Prize in National College Student Operating System Competition (2025)
-- 🏅 MCM/ICM Outstanding Winner Nominee - Top 1.4% globally (2025)
-- 📍 Based in Shenzhen, China
+My research focuses on **tactile dexterous manipulation**: building robots that can feel contact and react to it. I started by estimating touch from egocentric human video ([TouchAnything](https://jianyi2004.github.io/TouchAnything-Website/)), then built a predictive and reactive tactile foundation model ([TouchWorld](https://phanes-lab.github.io/TouchWorld-website/)), and most recently unified tactile data across embodiments to scale tactile dexterous world action models ([TouchWAM](https://touchwam.phanes-ai.com/)). I am also interested in embodied AI security and agent systems for software engineering.
 
----
+### 🔥 News
 
-### 🚀 Research Projects
+- **2026.12** &nbsp;🚀 [TouchWAM](https://touchwam.phanes-ai.com/) is released, with code, data and models.
+- **2026.07** &nbsp;📄 [TouchWorld](https://arxiv.org/abs/2607.07287) is on arXiv.
+- **2026.05** &nbsp;🖐️ [TouchAnything](https://jianyi2004.github.io/TouchAnything-Website/) is released.
+
+### 📝 Research
 
 <table>
 <tr>
-<td width="50%">
-
-#### 🔐 [INFUSE](https://jianyi2004.github.io/infuse-vla-backdoor/)
-Backdoor Attacks in Vision-Language-Action Models
-- Security vulnerabilities in embodied AI systems
-- Vision-language-action model robustness
-
-</td>
-<td width="50%">
-
-#### 🤖 [TouchAnything](https://jianyi2004.github.io/TouchAnything-Website/)
-Bimanual Tactile Estimation from Egocentric Video
-- Large-scale multi-view tactile dataset
-- 3D hand pose + dense pressure maps
-
+<td width="38%"><a href="https://touchwam.phanes-ai.com/"><img src="https://jianyi2004.github.io/images/TouchWAM.svg" alt="TouchWAM"></a></td>
+<td>
+<b>TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models</b><br>
+<sub><b>Jianyi Zhou</b>*, Yunhao Li*, Jiangbo Pei*, et al., Shuo Yang · 2026</sub><br>
+<a href="https://touchwam.phanes-ai.com/">Project</a> · <a href="https://github.com/PhanesAI/TouchWAM/blob/main/assets/TouchWAM.pdf">Paper</a> · <a href="https://github.com/PhanesAI/TouchWAM">Code</a> · <a href="https://huggingface.co/collections/PHANES-AI/touchwam-datasets">Data</a> · <a href="https://huggingface.co/collections/PHANES-AI/touchwam-models">Model</a>
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-#### 🦾 [ConLA](https://arxiv.org/pdf/2602.00557)
-Contrastive Latent Action Learning
-- Learning from human demonstration videos
-- Robotic manipulation with world models
-
+<td width="38%"><a href="https://phanes-lab.github.io/TouchWorld-website/"><img src="https://jianyi2004.github.io/images/TouchWorld_arch.png" alt="TouchWorld"></a></td>
+<td>
+<b>TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation</b><br>
+<sub><b>Jianyi Zhou</b>*, Feiyang Hong*, Yunhao Li*, et al., Shuo Yang · arXiv 2026</sub><br>
+<a href="https://phanes-lab.github.io/TouchWorld-website/">Project</a> · <a href="https://arxiv.org/abs/2607.07287">Paper</a>
 </td>
-<td width="50%">
-
+</tr>
+<tr>
+<td width="38%"><a href="https://jianyi2004.github.io/TouchAnything-Website/"><img src="https://jianyi2004.github.io/images/TouchAnything.png" alt="TouchAnything"></a></td>
+<td>
+<b>TouchAnything: A Dataset and Framework for Bimanual Tactile Estimation from Egocentric Video</b><br>
+<sub><b>Jianyi Zhou</b>, Ziteng Gao, Feiyang Hong, et al., Shuo Yang · arXiv 2026</sub><br>
+<a href="https://jianyi2004.github.io/TouchAnything-Website/">Project</a> · <a href="https://arxiv.org/abs/2605.13083">Paper</a> · <a href="https://github.com/Jianyi2004/TouchAnything">Code</a> · <a href="https://huggingface.co/datasets/zhouzhoujy/EgoTouch/tree/main">Data</a>
+</td>
+</tr>
+<tr>
+<td width="38%"><a href="https://jianyi2004.github.io/infuse-vla-backdoor/"><img src="https://jianyi2004.github.io/images/INFUSE.png" alt="INFUSE"></a></td>
+<td>
+<b>Inject Once Survive Later: Backdooring Vision-Language-Action Models to Persist Through Downstream Fine-tuning</b><br>
+<sub><b>Jianyi Zhou</b>, Yujie Wei, Ruichen Zhen, et al., Shuo Yang · arXiv 2026</sub><br>
+<a href="https://jianyi2004.github.io/infuse-vla-backdoor/">Project</a> · <a href="https://arxiv.org/abs/2602.00500">Paper</a>
 </td>
 </tr>
 </table>
 
----
+<p>More publications, including <a href="https://arxiv.org/abs/2605.01371">ESARBench</a> and <a href="https://arxiv.org/abs/2602.00557">ConLA</a>, are on my <a href="https://jianyi2004.github.io/#publications">homepage</a>.</p>
 
-### 🛠️ Tech Stack
+### 🏆 Honors
 
-**Languages & Frameworks:**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Tools & Platforms:**
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
-**Research Areas:**
-
-`Computer Vision` • `Embodied AI` • `World Models` • `Tactile Sensing` • `Robotic Manipulation` • `Vision-Language Models`
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Jianyi2004&theme=radical&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=c9d1d9)](https://github.com/Jianyi2004)
-
-</div>
-
----
-
-### 📫 Connect with Me
-
-<p align="left">
-  <a href="https://jianyi2004.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Personal_Website-4285F4?style=for-the-badge" alt="Website">
-  </a>
-  <a href="mailto:hitzhoujy@163.com" target="_blank">
-    <img src="https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge" alt="Email">
-  </a>
-  <a href="https://github.com/Jianyi2004" target="_blank">
-    <img src="https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jianyi2004&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
-</p>
-
-<p align="center">
-  <i>💡 "Building intelligent systems that perceive, understand, and interact with the physical world."</i>
-</p>
+- **2025** &nbsp;National Scholarship
+- **2025** &nbsp;First Prize, National College Student Operating System Competition
+- **2025** &nbsp;Outstanding Winner Nominee (Top 1.4%), MCM/ICM, as team leader
