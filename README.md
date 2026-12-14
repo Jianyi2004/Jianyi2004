@@ -29,8 +29,8 @@ My research focuses on **tactile dexterous manipulation**: building robots that 
 <td width="38%"><a href="https://touchwam.phanes-ai.com/"><img src="https://jianyi2004.github.io/images/TouchWAM.svg" alt="TouchWAM"></a></td>
 <td>
 <b>TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models</b><br>
-<sub><b>Jianyi Zhou</b>*, Yunhao Li*, Jiangbo Pei*, et al., Shuo Yang · 2026</sub><br>
-<a href="https://touchwam.phanes-ai.com/">Project</a> · <a href="https://github.com/PhanesAI/TouchWAM/blob/main/assets/TouchWAM.pdf">Paper</a> · <a href="https://github.com/PhanesAI/TouchWAM">Code</a> · <a href="https://huggingface.co/collections/PHANES-AI/touchwam-datasets">Data</a> · <a href="https://huggingface.co/collections/PHANES-AI/touchwam-models">Model</a>
+<sub><b>Jianyi Zhou</b>*, Yunhao Li*, Jiangbo Pei*, et al., Shuo Yang · arXiv 2026</sub><br>
+<a href="https://touchwam.phanes-ai.com/">Project</a> · <a href="https://arxiv.org/abs/2612.09653">Paper</a> · <a href="https://github.com/PhanesAI/TouchWAM">Code</a> · <a href="https://huggingface.co/collections/PHANES-AI/touchwam-datasets">Data</a> · <a href="https://huggingface.co/collections/PHANES-AI/touchwam-models">Model</a>
 </td>
 </tr>
 <tr>
