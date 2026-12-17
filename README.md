@@ -18,6 +18,7 @@ My research focuses on **tactile dexterous manipulation**: building robots that 
 
 ### 🔥 News
 
+- **2026.12** &nbsp;🎉 [TouchWorld](https://phanes-lab.github.io/TouchWorld-website/) is accepted to **ICLR 2027**.
 - **2026.12** &nbsp;🚀 [TouchWAM](https://touchwam.phanes-ai.com/) is released, with code, data and models.
 - **2026.07** &nbsp;📄 [TouchWorld](https://arxiv.org/abs/2607.07287) is on arXiv.
 - **2026.05** &nbsp;🖐️ [TouchAnything](https://jianyi2004.github.io/TouchAnything-Website/) is released.
@@ -37,7 +38,7 @@ My research focuses on **tactile dexterous manipulation**: building robots that 
 <td width="38%"><a href="https://phanes-lab.github.io/TouchWorld-website/"><img src="https://jianyi2004.github.io/images/TouchWorld_arch.png" alt="TouchWorld"></a></td>
 <td>
 <b>TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation</b><br>
-<sub><b>Jianyi Zhou</b>*, Feiyang Hong*, Yunhao Li*, et al., Shuo Yang · arXiv 2026</sub><br>
+<sub><b>Jianyi Zhou</b>*, Feiyang Hong*, Yunhao Li*, et al., Shuo Yang · <b>ICLR 2027</b></sub><br>
 <a href="https://phanes-lab.github.io/TouchWorld-website/">Project</a> · <a href="https://arxiv.org/abs/2607.07287">Paper</a>
 </td>
 </tr>
